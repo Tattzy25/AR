@@ -1,0 +1,15 @@
+{
+  "name": "mindar-project",
+  "version": "1.0.0",
+  "description": "A MindAR project deployed on Vercel",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "serve": "^14.2.1"
+  }
+}
